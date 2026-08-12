@@ -48,7 +48,7 @@ Production-grade open-source hotel revenue management systems are listed below, 
 
 ### ⚙️ Core Frameworks & Hotel / Pricing Platforms
 
-| Project | Description | License | GitHub Stars | Notes |
+| Project | Description | License | GitHub_Stars | Notes |
 |---------|-------------|---------|--------------|-------|
 | **[QloApps](https://github.com/webkul/hotelcommerce)** | Open-source hotel booking and management system (PrestaShop-based) with room management, reservations, and rate handling. | OSL-3.0 | [![Stars](https://img.shields.io/github/stars/webkul/hotelcommerce?style=social&color=white)](https://github.com/webkul/hotelcommerce/stargazers) | Popular open-source hotel commerce / PMS base |
 | **[HAIP — Hotel AI Platform](https://github.com/TelivityAI/haip)** | Open-source, self-hosted hotel PMS with reservations, rate plans (LOS/CTA), channel distribution, and built-in decision agents for revenue management and overbooking. | Apache 2.0 | [![Stars](https://img.shields.io/github/stars/TelivityAI/haip?style=social&color=white)](https://github.com/TelivityAI/haip/stargazers) | One of the most complete open hotel platforms with RMS-style agents |
