@@ -1,6 +1,6 @@
 # Awesome-Hotel-Revenue-Management
 
-# Top Hotel Revenue Management Platforms
+## Top Hotel Revenue Management Platforms
 
 A curated list of leading hotel revenue management systems (RMS) and dynamic pricing platforms for demand forecasting, rate optimization, open pricing, competitor analysis, and RevPAR maximization.  
 **Primary focus: open-source software.**
